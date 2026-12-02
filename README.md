@@ -112,9 +112,31 @@ También se puede iniciar la versión web mediante:
 npm run web
 ```
 
+## Capturas de pantalla
+
+### Aplicación web – React JS
+
+**Catálogo de productos**
+
+![React JS - Inicio](capturas/web-inicio.png)
+
+**Detalle de producto**
+
+![React JS - Detalle](capturas/web-detalle.png)
+
+### Aplicación móvil – React Native
+
+**Catálogo de productos**
+
+![React Native - Inicio](capturas/mobile-inicio.png)
+
+**Detalle de producto**
+
+![React Native - Detalle](capturas/mobile-detalle.png)
+
 ## Informe
 
-El informe explicativo del proyecto se encuentra en el archivo `informe.pdf`.
+El informe explicativo del proyecto se encuentra en el archivo `informe_proyecto.pdf`.
 
 ## Autor
 
