@@ -1,30 +1,31 @@
-Product Explorer – Proyecto Final
+# Product Explorer – Proyecto Final
 
-Curso: React JS & React Native
+**Curso:** React JS & React Native
 
-Descripción
+## Descripción
 
-Product Explorer es una aplicación para consultar productos utilizando una API externa. El proyecto cuenta con dos versiones: una aplicación web desarrollada con React JS y una aplicación móvil desarrollada con React Native.
+Product Explorer es una aplicación que permite consultar un catálogo de productos utilizando una API externa.
 
-Tecnologías utilizadas
+El proyecto cuenta con dos versiones:
 
-React JS
+- **React JS:** aplicación web.
+- **React Native:** adaptación móvil de la aplicación.
 
-React Native
+## Tecnologías utilizadas
 
-Expo
+- React JS
+- React Native
+- Expo
+- JavaScript
+- Axios
+- Vite
+- DummyJSON API
 
-JavaScript
+## Organización del proyecto
 
-Axios
-
-Vite
-
-DummyJSON API
-
-Organización del proyecto
-
+```text
 proyecto-react/
+│
 ├── react-js/
 │   └── proyecto/
 │       ├── src/
@@ -40,71 +41,83 @@ proyecto-react/
 │       └── index.js
 │
 ├── README.md
-├── informe.pdf
-└── capturas/
+└── informe.pdf
+```
 
-Funcionalidades
+## Funcionalidades
 
-React JS
+### React JS
 
-Listado de productos.
+- Listado de productos.
+- Búsqueda de productos.
+- Filtrado por categoría.
+- Ordenamiento de productos.
+- Visualización de detalles.
+- Gestión de favoritos.
 
-Búsqueda de productos.
+### React Native
 
-Consulta de detalles.
+- Listado de productos con imágenes y precios.
+- Búsqueda de productos.
+- Visualización de detalles.
+- Gestión de favoritos.
 
-Sección de favoritos.
+## API utilizada
 
-Consumo de API externa.
+Se utiliza [DummyJSON](https://dummyjson.com/) para obtener los datos de los productos.
 
-React Native
+Principales endpoints:
 
-Listado de productos con imágenes y precios.
+- `GET /products`: obtiene el listado de productos.
+- `GET /products/search?q={texto}`: busca productos.
+- `GET /products/categories`: obtiene las categorías disponibles para el filtro web.
 
-Búsqueda de productos.
+## Instalación y ejecución
 
-Visualización de detalles.
+### React JS
 
-Sección de favoritos.
+1. Abrir una terminal dentro de `react-js/proyecto`.
+2. Instalar las dependencias:
 
-Instalación y ejecución
-
-React JS
-
-Entrar en la carpeta react-js/proyecto.
-
-Instalar las dependencias:
-
+```bash
 npm install
+```
 
-Iniciar la aplicación:
+3. Ejecutar la aplicación:
 
+```bash
 npm run dev
+```
 
-Abrir en el navegador la dirección que indique Vite.
+4. Abrir en el navegador la dirección local indicada por Vite.
 
-React Native
+### React Native
 
-Entrar en la carpeta react-native/proyecto-mobile.
+1. Abrir una terminal dentro de `react-native/proyecto-mobile`.
+2. Instalar las dependencias:
 
-Instalar las dependencias:
-
+```bash
 npm install
+```
 
-Iniciar Expo:
+3. Iniciar Expo:
 
+```bash
 npm start
+```
 
-También se puede ejecutar la versión web con:
+También se puede iniciar la versión web mediante:
 
+```bash
 npm run web
+```
 
-API utilizada
+## Informe
 
-Se utiliza DummyJSON para obtener información de productos.
+El informe explicativo del proyecto se encuentra en el archivo `informe.pdf`.
 
-Página: https://dummyjson.com/
+## Autor
 
-Autor
+**Alberto Blanco**
 
-Proyecto realizado por Alberto Blanco como trabajo final del curso React JS & React Native.
+Proyecto realizado como trabajo final del curso React JS & React Native.
